@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">LUIS_DAS_ARTIMANHAS&#39; GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 70, Total Commits  : 4686, Total PRs: 165, Total Issues: 52, Contributed to (last year): 9</desc>
+        <title id="titleId">LUIS_DAS_ARTIMANHAS&#39; GitHub Stats, Rank: A</title>
+        <desc id="descId">Total Stars Earned: 70, Total Commits  : 4714, Total PRs: 165, Total Issues: 52, Contributed to (last year): 9</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 71.9841027456873;
+        stroke-dashoffset: 56.24486155243037;
       }
     }
   
@@ -150,7 +150,7 @@
         <g class="rank-text">
           
         <text x="-5" y="3" alignment-baseline="central" dominant-baseline="central" text-anchor="middle" data-testid="level-rank-icon">
-          A-
+          A
         </text>
       
         </g>
