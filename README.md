@@ -3,7 +3,7 @@
 <div align="center">
  <!-- link do readme typing svg -->
 <a href="https://pingobras.glitch.me">
-    <img src="https://readme-typing-svg.demolab.com?font=Monoton&weight=800&duration=2000&pause=1000&color=CC00FF&background=000000&center=true&vCenter=true&width=900&height=65&lines=LUIS+DAS+ARTIMANHAS+%7C+Bacharelando+em+Sistemas+de+Informacao" alt="Identificação e formação" />
+    <img src="https://readme-typing-svg.demolab.com?font=Monoton&weight=800&duration=2000&pause=1000&color=CC00FF&background=000000&center=true&vCenter=true&width=900&height=65&lines=LUIS+DAS+ARTIMANHAS+%7C+Bacharelado+em+Sistemas+de+Informacao" alt="Identificação e formação" />
 
    <img src="https://readme-typing-svg.demolab.com?font=Monoton&weight=800&duration=2000&pause=1000&color=00FFFF&background=000000&center=true&vCenter=true&width=900&height=65&lines=Software+Engineer+%7C+Systems+Architect+%7C+Project+Manager;Software+Developer+%7C+Systems+Analyst+%7C+IT+Consultant" alt="Cargos profissionais" />
 
