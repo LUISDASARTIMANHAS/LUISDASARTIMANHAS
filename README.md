@@ -3,9 +3,11 @@
 <div align="center">
  <!-- link do readme typing svg -->
 <a href="https://pingobras.glitch.me">
- <img src="https://readme-typing-svg.demolab.com?font=Monoton&weight=800&duration=2000&pause=1000&color=CC00FF&background=000000&center=verdadeiro&vCenter=verdadeiro&multiline=true&repeat=verdadeiro&width=550&height=200&lines=Bem-vindo+ao+perfil+de+LUIS+DAS+ARTIMANHAS!+%F0%9F%98%81;Sou+um+desenvolvedor+de+jogos.;Experi%C3%AAncia+como+t%C3%A9cnico+de+inform%C3%A1tica%2C;Montagem+e+manuten%C3%A7%C3%A3o+de+computadores%2C+e+redes.;Estou+sempre+em+busca+de+desafios+e+oportunidades.;Vamos+explorar+o+mundo+da+tecnologia+juntos!+%F0%9F%9A%80%F0%9F%92%BB" alt="Console De Informações ℹ" />
+    <img
+        src="https://readme-typing-svg.demolab.com?font=Monoton&weight=800&duration=2000&pause=1000&color=CC00FF&background=000000&center=true&vCenter=true&multiline=true&repeat=true&width=550&height=300&lines=LUIS+DAS+ARTIMANHAS;Bacharelando+em+Sistemas+de+Informacao;Software+Engineer+%7C+Software+Developer;Systems+Analyst+%7C+Systems+Architect;Project+Manager+%7C+IT+Consultant;Network+Engineer+%7C+DevOps+Engineer;Infrastructure+%26+Automation+Engineer;AI+Developer+%7C+Machine+Learning;Neural+Networks+%7C+Evolutionary+Algorithms;Cybersecurity+%7C+Network+Security;Backend+%7C+API+%7C+Database+Development;PostgreSQL+%7C+Docker+%7C+Node.js;IPv6+%7C+pfSense+%7C+WireGuard;Open+Source+%7C+Algorithm+Development;Technology+%7C+Research+%7C+Innovation"
+        alt="Perfil profissional de Luis das Artimanhas"
+    />
 </a>
-
 <!-- sub container estatisticas -->
  <div>
   <a href="https://github.com/LUISDASARTIMANHAS"> 
